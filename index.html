@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ऑनलाइन कर भरणा</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<style>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+}
+
+:root {
+    --primary-blue: #1a73e8; /* प्रोफेशनल ब्लू */
+    --dark-blue: #0d47a1;
+    --light-bg: #f8f9fa;
+    --text-dark: #202124;
+    --card-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+body {
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+}
+
+/* Navbar */
+.navbar {
+    background: white;
+    padding: 18px 5%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar h1 {
+    color: var(--primary-blue);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.navbar h1 i {
+    margin-right: 10px;
+}
+
+/* Hero Section */
+.hero {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.hero p {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* Grid & Cards */
+.main-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 400px));
+    gap: 30px;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    padding: 45px 30px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+    box-shadow: var(--card-shadow);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    border-color: var(--primary-blue);
+}
+
+.icon-circle {
+    width: 90px;
+    height: 90px;
+    background: #e8f0fe; /* Light Blue BG */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    font-size: 38px;
+    color: var(--primary-blue);
+    transition: 0.3s;
+}
+
+.card:hover .icon-circle {
+    background: var(--primary-blue);
+    color: white;
+}
+
+.card b {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.card span {
+    font-size: 14px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .hero h2 { font-size: 22px; }
+    .main-grid { grid-template-columns: 1fr; }
+}</style>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1><i class="fa-solid fa-building-columns"></i> ऑनलाइन कर भरणा</h1>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h2>तुमचा कर सुलभपणे भरा</h2>
+            <p>खालीलपैकी योग्य पर्याय निवडून पुढील प्रक्रिया पूर्ण करा.</p>
+            
+            <div class="main-grid">
+                <div class="card property-card" onclick="window.location.href='property-tax.php'">
+                    <div class="icon-circle">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <b>मालमत्ता कर</b>
+                    <span>Property Tax</span>
+                </div>
+
+                <div class="card other-card" onclick="window.location.href='other-tax.php'">
+                    <div class="icon-circle">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                    <b>इतर कर</b>
+                    <span>Other Taxes</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
